@@ -129,3 +129,5 @@ Built on [SurfSplat](https://github.com/hebing-sjtu/SurfSplat), [DepthSplat](htt
 ## License
 
 Code is under [CC BY-NC-SA 4.0](LICENSE). The rasterizer retains its [research-only Gaussian-Splatting license](submodules/rasterization/LICENSE.md). Selected ViT-L checkpoint weights are designated CC-BY-NC-4.0 because of their Depth Anything V2 lineage. See [full third-party notices](THIRD_PARTY_NOTICES.md); individual components and external weights retain their own terms. Dataset terms are listed under [Data](#data).
+
+**Patent notice.** The PaveSplat method is the subject of a pending Korean patent application, No. 10-2026-0249317, filed by the Electronics and Telecommunications Research Institute (ETRI), Republic of Korea. The CC BY-NC-SA 4.0 code license and the CC-BY-NC-4.0 weight license grant no patent rights. For commercial use or licensing, contact janghun@etri.re.kr.
